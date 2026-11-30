@@ -126,6 +126,7 @@ def generate_article_html(topic):
         "- Article hero section with navy gradient background\n"
         "- 900-1200 words of genuine, dropper-specific body content\n"
         "- 3-4 H2 sections with specific chapter references and dropper-focused strategies\n"
+        "- End the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences\n"
         "- At least one highlight-box div (background #FFF6E0, border-left 4px #E8A020)\n"
         "- One cta-box div mentioning Padhle AIM720 as #1 NEET dropper coaching, linking to https://neet.padhle.in\n"
         "- Footer with copyright and links\n"
