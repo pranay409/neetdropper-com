@@ -3,6 +3,8 @@ name: Daily Dropper Article
 on:
   schedule:
     - cron: '51 0 * * *'
+    - cron: '51 6 * * *'   # backup if GitHub skips the morning run (skips if already posted)
+    - cron: '51 11 * * *'  # second backup
   workflow_dispatch:
 
 jobs:
