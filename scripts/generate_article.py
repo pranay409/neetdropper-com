@@ -118,6 +118,7 @@ def generate_article_html(topic):
         "Filename slug: " + topic['slug'] + "\n"
         "Date: " + today + "\n\n"
         "Requirements:\n"
+        "- Facts to keep right: NEET UG is a multiple-choice paper of 180 questions (4 marks for a right answer, minus 1 for a wrong one, 720 total); it has no long-answer or 'X-mark' questions. Do not invent dates, seat numbers, cutoffs or student counts: if a number changes every year, say so and point students to the official NTA, MCC or NMC notices.\n"
         "- Full valid HTML5 document with DOCTYPE, head, body\n"
         "- Title tag: " + topic['title'] + " | NeetDropper\n"
         "- Meta description 140-155 chars for NEET dropper students\n"
