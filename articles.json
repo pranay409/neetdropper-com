@@ -161,11 +161,12 @@
     "category": "Strategy"
   },
   {
-    "title": "A Day in the Life of an AIM720 Dropper Batch Student",
+    "title": "How to Use a Weekly NEET Mentor Call in Your Drop Year",
     "url": "https://neetdropper.com/dropper-aim720-mentorship-experience.html",
     "date": "2026-10-25",
-    "description": "Explore a day in the life of an AIM720 dropper batch student. Real insights into NEET preparation, mentorship, and the structured approach that transforms droppers.",
-    "category": "Coaching"
+    "description": "How the AIM720 weekly mentor call works for NEET droppers, what to prepare, and questions to ask any coaching before you pay for mentorship.",
+    "category": "Coaching",
+    "updated": "2026-12-17"
   },
   {
     "title": "Why Comparing Yourself to Your NEET Batchmates Is Hurting Your Drop Year",
@@ -336,11 +337,12 @@
     "category": "Biology"
   },
   {
-    "title": "AIM720 vs Allen for NEET Droppers: Honest Comparison 2027",
+    "title": "AIM720 vs Allen for NEET Droppers 2027: Fees, Hours and Doubts",
     "url": "https://neetdropper.com/aim720-vs-allen-dropper.html",
     "date": "2026-08-02",
-    "description": "Compare AIM720 vs Allen coaching for NEET droppers. Real analysis of fees, faculty, MCQ accuracy, doubt support & success rates for 2027 exam.",
-    "category": "Coaching"
+    "description": "Padhle AIM720 and Allen's online dropper courses compared on fee, live hours, batch size, doubts, tests and refunds, with a source for each fact.",
+    "category": "Coaching",
+    "updated": "2026-12-17"
   },
   {
     "title": "Mechanics for NEET Droppers: Rebuild the Chapter That Costs You Most",
@@ -406,11 +408,12 @@
     "category": "Strategy"
   },
   {
-    "title": "Padhle AIM720 Batch for Droppers: What Is Included and Is It Worth It",
+    "title": "Padhle AIM720 Dropper Batch: Fee, Timings, Books and Refund Rules",
     "url": "https://neetdropper.com/padhle-aim720-dropper-batch-details.html",
     "date": "2026-07-23",
-    "description": "Complete breakdown of Padhle AIM720 batch for NEET droppers. Learn what's included, pricing, and if it's worth your investment.",
-    "category": "Coaching"
+    "description": "Padhle AIM720 dropper batch details for NEET 2027. ₹39,999 fee, 5 to 8 PM live classes, 60 students, mentor ratio, printed books and refund conditions.",
+    "category": "Coaching",
+    "updated": "2026-12-17"
   },
   {
     "title": "Plant Physiology for NEET Droppers: Photosynthesis and Hormones Guide",
@@ -497,11 +500,12 @@
     "category": "Physics"
   },
   {
-    "title": "Self Study vs Coaching for NEET Droppers: Which Actually Works?",
+    "title": "Self Study vs Coaching for NEET Droppers: How to Decide",
     "url": "https://neetdropper.com/dropper-self-study-vs-coaching.html",
     "date": "2026-07-10",
-    "description": "Compare self-study vs coaching for NEET droppers. Real data on success rates, time management, and which strategy actually works for your dropper year.",
-    "category": "Strategy"
+    "description": "Should a NEET dropper join coaching or study alone? A two-week test, real course fees, and a clear way to decide without made-up success statistics.",
+    "category": "Strategy",
+    "updated": "2026-12-17"
   },
   {
     "title": "Electrochemistry for NEET Droppers: Numericals and Concepts Simplified",
@@ -567,20 +571,6 @@
     "category": "Strategy"
   },
   {
-    "title": "Padhle AIM720 Review 2027 — Is It Worth It for NEET Droppers?",
-    "url": "https://neetdropper.com/aim720-dropper-review.html",
-    "date": "2026-06-29",
-    "description": "Honest, detailed review of Padhle AIM720 for NEET dropper students 2027. Fee, mentorship quality, live classes, study material, and verdict: is it worth ₹30,000?",
-    "category": "Strategy"
-  },
-  {
-    "title": "Best NEET Coaching for Droppers 2027 — Honest Rankings",
-    "url": "https://neetdropper.com/best-coaching-for-droppers.html",
-    "date": "2026-06-29",
-    "description": "Honest ranking of the best NEET coaching for dropper students 2027. Padhle AIM720 ranked #1. Full comparison of fee, mentorship, live classes, and results.",
-    "category": "Strategy"
-  },
-  {
     "title": "Biology Strategy for NEET Droppers 2027 — High-Yield Chapter Focus",
     "url": "https://neetdropper.com/dropper-biology-strategy.html",
     "date": "2026-06-29",
@@ -642,5 +632,21 @@
     "date": "2026-06-29",
     "description": "Honest, no-fluff guide to deciding whether to drop for NEET 2027. Who should drop, who shouldn't, and how to make the decision without fear or family pressure.",
     "category": "NEET"
+  },
+  {
+    "title": "Padhle AIM720 for NEET Droppers 2027: Who Should and Should Not Join",
+    "url": "https://neetdropper.com/aim720-dropper-review.html",
+    "date": "2026-06-29",
+    "description": "A plain guide to Padhle AIM720 for NEET droppers from the team that runs it. Fee, schedule, mentor, refund conditions, and who should choose another course.",
+    "category": "Strategy",
+    "updated": "2026-12-17"
+  },
+  {
+    "title": "Best NEET Dropper Batch for 2027: Fees, Dates and Who Each Suits",
+    "url": "https://neetdropper.com/best-coaching-for-droppers.html",
+    "date": "2026-06-29",
+    "description": "Best coaching for NEET droppers 2027, compared from a December start. Padhle AIM720, PW Yakeen, Allen, Aakash, Unacademy and Vedantu with fees and sources.",
+    "category": "Comparative",
+    "updated": "2026-12-17"
   }
 ]
