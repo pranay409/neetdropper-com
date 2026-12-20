@@ -13,6 +13,7 @@ NEETDropper.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Enzyme Kinetics for NEET Droppers: Michaelis-Menten and Inhibition](https://neetdropper.com/enzyme-kinetics-for-neet-droppers-michaelis-menten-and-inhibition.html): Master enzyme kinetics, Michaelis-Menten equation, and inhibition mechanisms for NEET. Dropper-focused strategies with NCERT clarity.
 - [Seed Structure and Germination for NEET Droppers: Dormancy and MCQ Patterns](https://neetdropper.com/seed-structure-and-germination-for-neet-droppers-dormancy-and-mcq-patt.html): Master seed structure, germination, and dormancy for NEET UG Biology. Dropper-focused MCQ patterns, NCERT chapter strategies, and exam timing.
 - [Flower Structure and Pollination for NEET Droppers: Stamen, Carpel and MCQs](https://neetdropper.com/flower-structure-and-pollination-for-neet-droppers-stamen-carpel-and-m.html): Master flower structure, stamen, carpel and pollination for NEET UG Biology. Dropper-focused strategies, MCQs and exam patterns.
 - [Nucleic Acids for NEET Droppers: DNA, RNA and Replication MCQs](https://neetdropper.com/nucleic-acids-for-neet-droppers-dna-rna-and-replication-mcqs.html): Master nucleic acids: DNA, RNA, and replication for NEET. Practice MCQs, ace exam strategies, and boost your Biology score.

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master enzyme kinetics, Michaelis-Menten equation, and inhibition mechanisms for NEET. Dropper-focused strategies with NCERT clarity.">
+    <title>Enzyme Kinetics for NEET Droppers: Michaelis-Menten and Inhibition | NeetDropper</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        nav {
+            background-color: #0C1B33;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style: none;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #E8A020;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0C1B33 0%, #1a2a4a 100%);
+            color: #fff;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #E8A020;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 1rem;
+        }
+        .meta {
+            font-size: 0.9rem;
+            color: #ddd;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        article {
+            background: #fff;
+        }
+        h2 {
+            color: #0C1B33;
+            font-size: 1.8rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #E8A020;
+            padding-bottom: 0.5rem;
+        }
+        h3 {
+            color: #0C1B33;
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+        p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        .highlight-box {
+            background-color: #FFF6E0;
+            border-left: 4px solid #E8A020;
+            padding: 1.2rem;
+            margin: 1.5rem 0;
+            border-radius: 2px;
+        }
+        .highlight-box strong {
+            color: #0C1B33;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+            background: #fff;
+        }
+        table thead {
+            background-color: #0C1B33;
+            color: #fff;
+        }
+        table th, table td {
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        table tr:hover {
+            background-color: #f0f0f0;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #E8A020 0%, #d4891a 100%);
+            color: #0C1B33;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 4px;
+            text-align: center;
+        }
+        .cta-box h3 {
+            color: #0C1B33;
+            margin-top: 0;
+        }
+        .cta-box a {
+            display: inline-block;
+            background-color: #0C1B33;
+            color: #E8A020;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 3px;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: transform 0.3s;
+        }
+        .cta-box a:hover {
+            transform: translateY(-2px);
+        }
+        footer {
+            background-color: #0C1B33;
+            color: #fff;
+            padding: 2rem;
+            margin-top: 3rem;
+            text-align: center;
+        }
+        footer a {
+            color: #E8A020;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        footer ul {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        footer li {
+            display: inline-block;
+            margin: 0 1rem;
+        }
+        .faq h3 {
+            font-size: 1.2rem;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+<link rel="canonical" href="https://neetdropper.com/enzyme-kinetics-for-neet-droppers-michaelis-menten-and-inhibition.html">
+<meta property="og:title" content="Enzyme Kinetics for NEET Droppers: Michaelis-Menten and Inhibition">
+<meta property="og:description" content="Master enzyme kinetics, Michaelis-Menten equation, and inhibition mechanisms for NEET. Dropper-focused strategies with NCERT clarity.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://neetdropper.com/enzyme-kinetics-for-neet-droppers-michaelis-menten-and-inhibition.html">
+<meta property="og:site_name" content="NEETDropper">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Enzyme Kinetics for NEET Droppers: Michaelis-Menten and Inhibition">
+<meta name="twitter:description" content="Master enzyme kinetics, Michaelis-Menten equation, and inhibition mechanisms for NEET. Dropper-focused strategies with NCERT clarity.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Enzyme Kinetics for NEET Droppers: Michaelis-Menten and Inhibition", "description": "Master enzyme kinetics, Michaelis-Menten equation, and inhibition mechanisms for NEET. Dropper-focused strategies with NCERT clarity.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "NEETDropper", "url": "https://neetdropper.com/"}, "publisher": {"@type": "Organization", "name": "NEETDropper", "url": "https://neetdropper.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetdropper.com/enzyme-kinetics-for-neet-droppers-michaelis-menten-and-inhibition.html"}, "articleSection": "Biology"}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I quickly identify inhibition type from a graph?", "acceptedAnswer": {"@type": "Answer", "text": "On a Lineweaver-Burk plot, look at where lines intersect: y-axis = competitive, x-axis = non-competitive, parallel lines = uncompetitive. Alternatively, ask if substrate can overcome the effect. If yes, competitive; if no, check whether V max alone decreases (non-competitive) or both decrease (uncompetitive)."}}, {"@type": "Question", "name": "Why is enzyme kinetics important for NEET if it's only a few questions?", "acceptedAnswer": {"@type": "Answer", "text": "Although enzyme kinetics carries a few questions per year, the variation is high, and these questions are often multi-part or integrative, testing both concepts and application. Moreover, understanding kinetics strengthens your grasp of metabolism, which accounts for a larger share of Biology questions."}}, {"@type": "Question", "name": "Can I solve enzyme kinetics problems without a calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. NEET does not permit calculators, so questions are designed to be solvable by estimation or conceptual reasoning. Focus on understanding graphs, identifying patterns in Lineweaver-Burk plots, and reasoning through inhibition types rather than numerical computation."}}, {"@type": "Question", "name": "How do I connect enzyme kinetics to the NCERT syllabus?", "acceptedAnswer": {"@type": "Answer", "text": "Enzyme kinetics is covered in the NCERT chapters Biochemistry and Plant Physiology . The Biochemistry chapter introduces the Michaelis-Menten equation and inhibition types. The Plant Physiology chapter applies these concepts to plant metabolic regulation. Read both and note the examples given; NEET questions often build on them."}}, {"@type": "Question", "name": "Ready to Master Enzyme Kinetics and All of Biology?", "acceptedAnswer": {"@type": "Answer", "text": "Our own AIM720 batch on Padhle is built for NEET droppers. Live sessions, strategy modules, and rigorous mock tests will help you tackle enzyme kinetics and every other topic with confidence. Join now and start your comeback."}}]}</script>
+</head>
+<body>
+<!-- padhle-insta-top --><div style="background:linear-gradient(90deg,#962FBF,#D62976,#FA7E1E);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.4;text-align:center;padding:8px 12px"><a href="https://www.instagram.com/neet.toon/" rel="me" style="color:#fff;text-decoration:none;font-weight:600">&#128247; Follow @neet.toon on Instagram</a><span style="opacity:.7"> &nbsp;·&nbsp; </span><a href="/ig/" style="color:#fff;text-decoration:underline">Reel notes</a></div><div style="max-width:800px;margin:20px auto 0;padding:0 24px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#E8A020;text-decoration:none;font-weight:600;">Karan Malhotra</a> &middot; 📅 December 20, 2026</div>
+    <nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/neet-dropper-complete-guide.html">Complete Guide</a></li>
+            <li><a href="/best-coaching-for-droppers.html">Coaching</a></li>
+            <li><a href="https://neet.padhle.in">Padhle</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>Enzyme Kinetics for NEET Droppers</h1>
+        <p>Michaelis-Menten Equation, Inhibition, and High-Yield Strategies</p>
+        <div class="meta">
+            <strong>Biology</strong> | Published December 20, 2026
+        </div>
+    </div>
+
+    <div class="container">
+        <article>
+            <p>Enzyme kinetics is a cornerstone of biochemistry in the NEET UG syllabus, and droppers must approach it with precision. The 90 Biology questions (45 Botany, 45 Zoology) in a 180-minute paper demand speed and accuracy—you have roughly one minute per question on average—so mastery of enzyme kinetics concepts and calculations will give you a decisive edge. This topic bridges NCERT chapters on <em>Biochemistry</em> and <em>Plant Physiology</em>, and understanding the Michaelis-Menten equation and inhibition types is essential for both direct questions and application-based scenarios.</p>
+
+            <h2>What Enzyme Kinetics Really Tests on NEET</h2>
+            <p>The NEET UG paper consists of 180 multiple-choice questions, each worth 4 marks for a correct answer and −1 for an incorrect one (720 total marks). There are no long-answer or 'X-mark' questions, so every enzyme kinetics question is a single correct choice among four options. The NTA tie-break process (should equal marks occur) prioritizes Biology first, then Chemistry, then Physics, followed by a lower proportion of wrong answers and finally a random process.</p>
+
+            <p>Enzyme kinetics usually carries a few questions per year, and the focus is squarely on <strong>conceptual understanding</strong> and <strong>graph interpretation</strong> rather than complex numerical calculations (note: calculators are not allowed). Questions typically ask you to:</p>
+            <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li>Identify the Michaelis constant (K<sub>m</sub>) and maximum velocity (V<sub>max</sub>) from a Lineweaver-Burk plot or velocity-substrate graph</li>
+                <li>Distinguish between competitive, non-competitive, and uncompetitive inhibition</li>
+                <li>Predict enzyme behavior under changing substrate concentration, pH, temperature, or inhibitor presence</li>
+                <li>Apply concepts to real biochemical pathways (e.g., feedback inhibition in glycolysis)</li>
+            </ul>
+
+            <h2>Michaelis-Menten Kinetics: Core Concepts for Droppers</h2>
+            <p>The Michaelis-Menten equation is the backbone of enzyme kinetics. The NCERT chapter on <em>Biochemistry</em> introduces the concept, and you must understand both the equation and its graphical representation:</p>
+
+            <p style="text-align: center; font-weight: bold; margin: 1.5rem 0;">v = V<sub>max</sub> × [S] / (K<sub>m</sub> + [S])</p>
+
+            <p>where <strong>v</strong> is reaction velocity, <strong>V<sub>max</sub></strong> is maximum velocity, <strong>[S]</strong> is substrate concentration, and <strong>K<sub>m</sub></strong> is the Michaelis constant.</p>
+
+            <div class="highlight-box">
+                <strong>Dropper Focus:</strong> Memorize what K<sub>m</sub> means: it is the substrate concentration at which the enzyme operates at half its maximum velocity (v = V<sub>max</sub>/2). A <em>lower K<sub>m</sub></em> indicates <em>higher affinity</em>—the enzyme needs less substrate to reach half-maximal speed. A <em>higher K<sub>m</sub></em> means lower affinity. This distinction is tested repeatedly in NEET variants.
+            </div>
+
+            <p>The practical value of the Michaelis-Menten equation lies in the <strong>Lineweaver-Burk plot</strong>, which is a double-reciprocal graph (1/v versus 1/[S]). This linear transformation makes it easy to extract K<sub>m</sub> and V<sub>max</sub> graphically:</p>
+
+            <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li><strong>y-intercept</strong> = 1/V<sub>max</sub></li>
+                <li><strong>x-intercept</strong> = −1/K<sub>m</sub></li>
+                <li><strong>slope</strong> = K<sub>m</sub>/V<sub>max</sub></li>
+            </ul>
+
+            <p>For droppers pressed for time during the 180-minute exam, focus on <strong>recognizing the shape</strong> of Lineweaver-Burk plots under different inhibition conditions rather than deriving values from scratch. This saves critical seconds.</p>
+
+            <h2>Enzyme Inhibition: Types and NEET Strategy</h2>
+            <p>Inhibition questions often appear because they test both conceptual understanding and graph reading. The NCERT chapter on <em>Biochemistry</em> covers three main types, and you must distinguish them quickly:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Inhibition Type</th>
+                        <th>Effect on K<sub>m</sub></th>
+                        <th>Effect on V<sub>max</sub></th>
+                        <th>Lineweaver-Burk Pattern</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Competitive</strong></td>
+                        <td>Increases (↑)</td>
+                        <td>Unchanged (—)</td>
+                        <td>Lines converge at y-axis (same y-intercept)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Non-competitive</strong></td>
+                        <td>Unchanged (—)</td>
+                        <td>Decreases (↓)</td>
+                        <td>Lines converge at x-axis (same x-intercept)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Uncompetitive</strong></td>
+                        <td>Decreases (↓)</td>
+                        <td>Decreases (↓)</td>
+                        <td>Parallel lines with same slope</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Competitive inhibition:</strong> The inhibitor competes directly with the substrate for the enzyme's active site. It can be overcome by increasing substrate concentration—a key point in NEET questions. Classic example: statins inhibiting HMG-CoA reductase in cholesterol synthesis.</p>
+
+            <p><strong>Non-competitive inhibition:</strong> The inhibitor binds to a site other than the active site, so excess substrate cannot overcome it. This is common in allosteric regulation and feedback inhibition. For example, CTP inhibits aspartate transcarbamoylase (ATCase) in pyrimidine synthesis.</p>
+
+            <p><strong>Uncompetitive inhibition:</strong> The inhibitor binds only to the enzyme-substrate complex, not the free enzyme. Both K<sub>m</sub> and V<sub>max</sub> decrease proportionally, keeping the K<sub>m</sub>/V<sub>max</sub> ratio constant. This is less commonly tested but appears in questions on metabolic regulation.</p>
+
+            <div class="highlight-box">
+                <strong>Exam Tip for Droppers:</strong> When a NEET question shows a Lineweaver-Burk plot or describes an inhibition scenario, first ask: "Can the inhibitor be overcome by substrate?" If yes, it is competitive. If no, check whether V<sub>max</sub> or K<sub>m</sub> (or both) change to identify non-competitive or uncompetitive inhibition. This three-step filter will solve most questions in under 30 seconds.
+            </div>
+
+            <h2>Application in NEET: Metabolic Pathways and Feedback Inhibition</h2>
+            <p>Enzyme kinetics is not abstract—NEET questions connect it to real metabolic pathways covered in <em>Plant Physiology</em> and <em>Biochemistry</em> chapters. Feedback inhibition is a classic example:</p>
+
+            <p>In <strong>glycolysis</strong>, phosphofructokinase (PFK) catalyzes the third step (conversion of fructose-6-phosphate to fructose-1,6-bisphosphate). This is a key regulatory point. When ATP and citrate (end products) accumulate, they act as non-competitive inhibitors of PFK, slowing glycolysis. This prevents waste of resources. A NEET question might ask: "Why does increased ATP decrease the rate of glycolysis?" The answer invokes non-competitive inhibition of PFK.</p>
+
+            <p>Similarly, in <strong>the citric acid cycle</strong>, isocitrate dehydrogenase is inhibited by its products (NADH, ATP, succinyl-CoA), again via allosteric (non-competitive) mechanisms. Understanding these regulatory patterns helps you answer not just kinetics questions but also metabolic regulation questions.</p>
+
+            <p>For droppers aiming to maximize marks in Biology (which bears the highest weight in tie-breaks), spend time linking enzyme kinetics to real examples. This deepens retention and helps you answer 'explain why' questions confidently.</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <h3>What is the difference between K<sub>m</sub> and K<sub>cat</sub>?</h3>
+            <p>K<sub>m</sub> (Michaelis constant) is the substrate concentration at half-maximal velocity and measures enzyme-substrate affinity. K<sub>cat</sub> (turnover number) is the number of substrate molecules converted per enzyme molecule per unit time and measures catalytic efficiency. NEET typically tests K<sub>m</sub> rather than K<sub>cat</sub>, but understanding both helps you grasp enzyme kinetics fully.</p>
+
+            <h3>How do I quickly identify inhibition type from a graph?</h3>
+            <p>On a Lineweaver-Burk plot, look at where lines intersect: y-axis = competitive, x-axis = non-competitive, parallel lines = uncompetitive. Alternatively, ask if substrate can overcome the effect. If yes, competitive; if no, check whether V<sub>max</sub> alone decreases (non-competitive) or both decrease (uncompetitive).</p>
+
+            <h3>Why is enzyme kinetics important for NEET if it's only a few questions?</h3>
+            <p>Although enzyme kinetics carries a few questions per year, the variation is high, and these questions are often multi-part or integrative, testing both concepts and application. Moreover, understanding kinetics strengthens your grasp of metabolism, which accounts for a larger share of Biology questions.</p>
+
+            <h3>Can I solve enzyme kinetics problems without a calculator?</h3>
+            <p>Yes. NEET does not permit calculators, so questions are designed to be solvable by estimation or conceptual reasoning. Focus on understanding graphs, identifying patterns in Lineweaver-Burk plots, and reasoning through inhibition types rather than numerical computation.</p>
+
+            <h3>How do I connect enzyme kinetics to the NCERT syllabus?</h3>
+            <p>Enzyme kinetics is covered in the NCERT chapters <em>Biochemistry</em> and <em>Plant Physiology</em>. The <em>Biochemistry</em> chapter introduces the Michaelis-Menten equation and inhibition types. The <em>Plant Physiology</em> chapter applies these concepts to plant metabolic regulation. Read both and note the examples given; NEET questions often build on them.</p>
+
+        </article>
+
+        <div class="cta-box">
+            <h3>Ready to Master Enzyme Kinetics and All of Biology?</h3>
+            <p>Our own AIM720 batch on Padhle is built for NEET droppers. Live sessions, strategy modules, and rigorous mock tests will help you tackle enzyme kinetics and every other topic with confidence. Join now and start your comeback.</p>
+            <a href="https://neet.padhle.in">Explore AIM720 on Padhle</a>
+        </div>
+    </div>
+
+    <!-- sister-link --><p style="max-width:760px;margin:24px auto 0;padding:0 20px;font-size:16px;line-height:1.6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Another take on this chapter: <a href="https://neetaspirant.com/enzyme-kinetics-for-neet-michaelis-menten-and-enzyme-inhibition.html">Enzyme Kinetics for NEET: Michaelis-Menten and Enzyme Inhibition</a> (neetaspirant.com).</p>
+<!-- padhle-related --><nav aria-label="Related articles" style="max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1F1F1F">Related articles</div><ul style="margin:0;padding-left:18px;font-size:16px;line-height:1.5"><li style="margin:6px 0"><a href="https://neetdropper.com/seed-structure-and-germination-for-neet-droppers-dormancy-and-mcq-patt.html" style="color:#C2410C;text-decoration:none">Seed Structure and Germination for NEET Droppers: Dormancy and MCQ Patterns</a></li><li style="margin:6px 0"><a href="https://neetdropper.com/flower-structure-and-pollination-for-neet-droppers-stamen-carpel-and-m.html" style="color:#C2410C;text-decoration:none">Flower Structure and Pollination for NEET Droppers: Stamen, Carpel and MCQs</a></li><li style="margin:6px 0"><a href="https://neetdropper.com/nucleic-acids-for-neet-droppers-dna-rna-and-replication-mcqs.html" style="color:#C2410C;text-decoration:none">Nucleic Acids for NEET Droppers: DNA, RNA and Replication MCQs</a></li><li style="margin:6px 0"><a href="https://neetdropper.com/vertebrate-skeletal-system-for-neet-droppers-bone-types-and-joint-mcqs.html" style="color:#C2410C;text-decoration:none">Vertebrate Skeletal System for NEET Droppers: Bone Types and Joint MCQs</a></li></ul></nav>
+<!-- padhle-insta --><div style="max-width:760px;margin:24px auto;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #F1E3D6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box"><span style="font-size:15px;color:#1F1F1F">Short NEET reels by <b>NEET Toon</b> on Instagram</span><span><a href="https://www.instagram.com/neet.toon/" rel="me" style="color:#C2410C;font-weight:600;text-decoration:none;margin-right:14px">Follow @neet.toon</a><a href="/ig/" style="color:#C2410C;font-weight:600;text-decoration:none">Reel notes</a></span></div>
+<footer>
+        <p>&copy; 2026 NeetDropper. All rights reserved.</p>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/neet-dropper-complete-guide.html">Complete Guide</a></li>
+            <li><a href="/best-coaching-for-droppers.html">Coaching</a></li>
+            <li><a href="https://neet.padhle.in">Padhle</a></li>
+        </ul>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">This website is run by Padhle. NEET is conducted by NTA. Always verify official guidelines at the NTA portal.</p>
+    </footer>
+<!-- padhle-tracker --><script>(function(){var E="https://padhle-blog-tracker.lovable.app/api/public/track";var s=location.hostname.replace(/^www\./,"");var v="anon";try{v=localStorage.getItem("pt_vid");if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("pt_vid",v)}}catch(e){}function send(d){d.site=s;d.path=location.pathname;d.visitor_id=v;d.referrer=document.referrer||"";var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(E,b))return}catch(e){}try{fetch(E,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}send({event:"view"});document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&/(^|\.)padhle\.in$/i.test(a.hostname)){send({event:"click",target:a.href})}},true)})();</script>
+</body>
+</html>
